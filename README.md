@@ -6,7 +6,7 @@ MarketSpec is an experimental open-source toolkit for compiling explicit event c
 
 It is intentionally **not** a trading bot, exchange, custody system, or oracle that invents missing facts.
 
-## v0.1 core
+## Implemented in v0.1
 
 The public core provides:
 
@@ -47,7 +47,7 @@ marketspec conformance
 
 For a fresh clone, follow the [5-minute quickstart](docs/QUICKSTART.md). The [worked examples](docs/EXAMPLES.md) reuse the versioned conformance corpus so expected hashes and fail-closed outcomes stay reproducible.
 
-The conformance command runs the bundled, versioned offline golden corpus. See `CONFORMANCE.md`; the JSON corpus is directly reusable by third-party implementations without ResolveOps.
+The conformance command runs the bundled, versioned offline corpus. See [CONFORMANCE.md](CONFORMANCE.md); the JSON corpus can also be used by independent implementations.
 
 Evidence records are typed objects with `source_id`, `field`, timezone-aware `observed_at`, decimal-string/integer `value`, boolean `final`, and non-negative integer `revision`.
 
@@ -59,7 +59,7 @@ Evidence records are typed objects with `source_id`, `field`, timezone-aware `ob
 - Use decimal/fixed-point values for settlement thresholds.
 - Preserve deterministic canonicalization and replay.
 - Make missing and conflicting evidence explicit rather than silently producing YES/NO.
-- Keep the core useful without a hosted ResolveOps account.
+- Keep the core independently usable offline, without hosted services or credentials.
 
 ## Local verification
 
@@ -75,15 +75,11 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the contract/evidence model
 
 MarketSpec is pre-1.0. Compatibility expectations, changelog rules, exact-SHA release gates, and tag provenance are documented in `docs/RELEASING.md`. User-visible changes are recorded in `CHANGELOG.md`.
 
-No public package availability is implied by this repository alone; publication must be verified separately after a release is actually uploaded.
+The source currently represents an experimental pre-1.0 project. Check [Releases](https://github.com/sangtrx/marketspec/releases) for actual published artifacts; a Git commit alone is not a package release.
 
 ## Contributing and security
 
 Start with [CONTRIBUTING.md](CONTRIBUTING.md). Community behavior is covered by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and security reports should follow [SECURITY.md](SECURITY.md).
-
-## Maintainers
-
-Public source, tests and release documentation in this repository describe the supported interfaces and their limitations.
 
 ## License
 

@@ -1,6 +1,6 @@
 # Contributing to MarketSpec
 
-Thanks for helping improve MarketSpec. This repository is the complete public contribution surface: external contributors do **not** need access to Sang's private workflow data, ResolveOps internals, or Curren research.
+Thanks for helping improve MarketSpec. This repository contains the public source, tests, fixtures and contribution guidance.
 
 ## Local setup
 
@@ -71,8 +71,6 @@ Documentation-only changes should still be internally consistent with the source
 Use the repository issue forms when they fit. Bug reports should include a minimal reproducible spec/fixture or enough evidence to reconstruct one safely. Change proposals should state the deterministic acceptance condition, not only the desired UI or prose outcome.
 
 Pull requests should include the commands run and their results. Link a public issue when one exists.
-
-Maintainer workflow may reference `sangtrx/sang-workspace`, but contributors are not expected to read or update that repository to participate here.
 
 ## Security reports
 

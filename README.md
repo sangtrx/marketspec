@@ -79,11 +79,11 @@ No public package availability is implied by this repository alone; publication 
 
 ## Contributing and security
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md). External contributors only need this public repository; private maintainer workflow data is not required. Community behavior is covered by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and security reports should follow [SECURITY.md](SECURITY.md).
+Start with [CONTRIBUTING.md](CONTRIBUTING.md). Community behavior is covered by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and security reports should follow [SECURITY.md](SECURITY.md).
 
 ## Maintainers
 
-Internal workflow authority lives in `sangtrx/sang-workspace`; repository `main` is source truth. External users do not need the internal workflow to install, run, or evaluate MarketSpec.
+Public source, tests and release documentation in this repository describe the supported interfaces and their limitations.
 
 ## License
 
